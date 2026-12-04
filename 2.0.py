@@ -3,8 +3,6 @@
 waypoints = "roygbv" * 2000
 position= 0
 
-
-
 with open("Assets/2.0 Program Robot") as file:
     wanted = file.read().strip()
 
